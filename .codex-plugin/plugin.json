@@ -1,0 +1,12 @@
+{
+  "name": "vulnerability-reports",
+  "version": "1.7.0",
+  "license": "MIT",
+  "description": "Review supplied evidence and draft vulnerability reports for coordinated disclosure.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Vulnerability Reports",
+    "shortDescription": "Review evidence and prepare vulnerability reports",
+    "category": "Productivity"
+  }
+}

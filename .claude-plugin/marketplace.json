@@ -1,0 +1,14 @@
+{
+  "name": "turboflexer-skills",
+  "description": "Review supplied evidence and draft vulnerability reports for coordinated disclosure.",
+  "owner": {
+    "name": "turboflexer"
+  },
+  "plugins": [
+    {
+      "name": "vulnerability-reports",
+      "source": "./",
+      "description": "Review supplied evidence and draft vulnerability reports for coordinated disclosure."
+    }
+  ]
+}
